@@ -1,5 +1,17 @@
 .ignore/
 
+# Redesign baseline captures (local only)
+docs/baseline/
+
+# Playwright CLI artifacts
+.playwright-cli/
+
+# Original photos (may carry EXIF/GPS)
+photos-src/
+
+# Public images and the resume, deployed to https://assets.by-hahn.com
+by-hahn-assets/
+
 # OS Files
 .DS_Store
 Thumbs.db
