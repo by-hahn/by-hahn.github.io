@@ -1,0 +1,181 @@
+{
+  "groups": [
+    { "id": "university", "label": "University", "period": "2023 – Present" },
+    { "id": "high-school", "label": "High School", "period": "2019 – 2022" }
+  ],
+  "projects": [
+    {
+      "id": "blog",
+      "title": "Custom Technical Blog & Static Publishing System",
+      "description": "A static site generator in Node.js that turns Markdown into the static HTML behind blog.by-hahn.com.",
+      "highlights": [
+        "Built an extensible, template- and metadata-driven publishing architecture that transforms Markdown content into static HTML.",
+        "Re-architected an initial GitHub API-based, client-rendered blog into a build-time system, removing API rate-limit dependencies while improving reliability, SEO, and initial-page rendering.",
+        "Automated deployment with GitHub Actions, including sitemap, Open Graph metadata, and a posts-index.json that surfaces the Automatic Control × AI series on this site without rebuilding it."
+      ],
+      "role": "Personal project",
+      "team": "",
+      "year": "Jan 2026 – Present",
+      "tags": ["Node.js", "JavaScript", "Markdown", "GitHub Actions"],
+      "url": "https://blog.by-hahn.com",
+      "links": { "github": "https://github.com/by-hahn/blog", "report": "", "demo": "" },
+      "photos": [
+        { "src": "https://assets.by-hahn.com/projects/abcde-1.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/abcde-2.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/abcde-3.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/abcde-4.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/img-003.webp", "caption": "" }
+      ],
+      "group": "university",
+      "featured": true
+    },
+    {
+      "id": "music-recognition",
+      "title": "Music Recognition App",
+      "description": "A Python desktop app that identifies songs from 10-second audio samples and keeps a browsable search history.",
+      "highlights": [
+        "Identifies songs through the AudD API and retrieves album metadata and cover art with the Spotify Web API.",
+        "Built persistent search history with SQLite and JSON, reusable result windows, calendar and list views, and synchronized light/dark themes.",
+        "Refactored a roughly 2,000-line monolithic course project into separate UI, API, database, theme, and utility modules, continuing independent development through releases v1.0–v2.1.0."
+      ],
+      "role": "Personal project",
+      "team": "",
+      "year": "Fall 2024 – Present",
+      "tags": ["Python", "Tkinter", "AudD API", "Spotify API"],
+      "url": "",
+      "links": { "github": "https://github.com/by-hahn/Music-Recognition-App", "report": "", "demo": "" },
+      "photos": [
+        { "src": "https://assets.by-hahn.com/projects/music-recog-1.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/music-recog-2.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/music-recog-3.webp", "caption": "" }
+      ],
+      "group": "university",
+      "featured": true
+    },
+    {
+      "id": "photomoa",
+      "title": "PhotoMoa",
+      "description": "A cross-platform iOS/Android app for creating and sharing collaborative photo albums and discovering nearby photo booths.",
+      "highlights": [
+        "Implemented core album functionality on Firebase-based backend services and contributed selected React Native frontend features.",
+        "Validated the concept through an 18-person user survey during an intercollegiate ideathon, then built a functional prototype and live demo.",
+        "Won the Grand Prize (1st Place) at the KNU SW EDU Startup Hackathon Competition."
+      ],
+      "role": "Backend Developer, Frontend Contributor",
+      "team": "5",
+      "year": "Spring 2025",
+      "tags": ["React Native", "Firebase"],
+      "url": "",
+      "links": { "github": "", "report": "", "demo": "https://youtu.be/Gd8PPoeEQ6Q" },
+      "photos": [
+        { "src": "https://assets.by-hahn.com/projects/photomoa-1.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/photomoa-2.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/photomoa-3.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/photomoa-4.webp", "caption": "" }
+      ],
+      "group": "university",
+      "featured": true
+    },
+    {
+      "id": "mbti-match",
+      "title": "MBTI Neighbor Match",
+      "description": "A C++ friend recommendation app over a generated 2,000-user database, with console and MFC GUI frontends sharing common logic.",
+      "highlights": [
+        "Generated population-weighted test data and managed it through CSV files and STL containers.",
+        "Designed a scoring algorithm that filters candidates by region and gender, then ranks matches with a 16×16 MBTI compatibility matrix, lifestyle, pet preference, and hobby similarity."
+      ],
+      "role": "Personal project",
+      "team": "",
+      "year": "Spring 2025",
+      "tags": ["C++", "MFC", "STL", "Visual Studio"],
+      "url": "",
+      "links": { "github": "https://github.com/by-hahn/MBTI-Neighbor-Match", "report": "", "demo": "" },
+      "photos": [
+        { "src": "https://assets.by-hahn.com/projects/abcde-4.webp", "caption": "" }
+      ],
+      "group": "university",
+      "featured": true
+    },
+    {
+      "id": "abcde-wristband",
+      "title": "ABCDE Wristband",
+      "description": "An idea-stage research proposal for a battery-free wearable that warns swimmers of marine hazards through underwater acoustic signals, submitted to the KNU EERC ICT Innovative Idea Competition.",
+      "highlights": [
+        "Wrote a research-style summary of the concept for the competition's preliminary round, covering rip currents, jellyfish, sharks, and other hazards.",
+        "Proposed a hydrogel-based self-powering mechanism, buoy-to-wearable acoustic communication, and a multi-color LED warning system for hazard levels and signal loss."
+      ],
+      "role": "Team Lead",
+      "team": "4",
+      "year": "May 2025",
+      "tags": ["Underwater Acoustics", "Wearables", "Hydrogel"],
+      "url": "",
+      "links": { "github": "", "report": "", "demo": "" },
+      "photos": [
+        { "src": "https://assets.by-hahn.com/projects/abcde-1.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/abcde-2.webp", "caption": "" },
+        { "src": "https://assets.by-hahn.com/projects/abcde-3.webp", "caption": "", "cover": true },
+        { "src": "https://assets.by-hahn.com/projects/abcde-4.webp", "caption": "" }
+      ],
+      "group": "university",
+      "featured": false
+    },
+    {
+      "id": "pi-assistant",
+      "title": "Raspberry Pi AI Assistant",
+      "description": "A Raspberry Pi-based AI assistant that integrated the Google Assistant SDK and school-meal data parsing in a custom 3D-printed enclosure.",
+      "highlights": [
+        "Built as the first project of AI BerryPi, the student AI/maker club I founded.",
+        "Won 2nd Place at the 2019 Autonomous Club Activity Presentation Competition."
+      ],
+      "role": "Founding President, AI BerryPi",
+      "team": "",
+      "year": "2019",
+      "tags": ["Raspberry Pi", "Google Assistant SDK", "3D Printing"],
+      "url": "",
+      "links": { "github": "", "report": "", "demo": "" },
+      "photos": [
+        { "src": "https://assets.by-hahn.com/projects/profile-hey-1.webp", "caption": "" }
+      ],
+      "group": "high-school",
+      "featured": false
+    },
+    {
+      "id": "holographic-vc-system",
+      "title": "Holographic Video-Conferencing System",
+      "description": "A holographic video-conferencing system designed and developed under a government-sponsored Maker Culture Expansion Project.",
+      "highlights": [
+        "Directed the team through a project administered by KISED, under Korea’s Ministry of SMEs and Startups.",
+        "Secured KRW 3.5M in project funding."
+      ],
+      "role": "Team Lead",
+      "team": "5",
+      "year": "2019 – 2020",
+      "tags": [],
+      "url": "",
+      "links": { "github": "", "report": "", "demo": "" },
+      "photos": [
+        { "src": "https://assets.by-hahn.com/projects/profile-hey-2.webp", "caption": "" }
+      ],
+      "group": "high-school",
+      "featured": false
+    },
+    {
+      "id": "iot-smart-home",
+      "title": "IoT Smart-Home System",
+      "description": "A Raspberry Pi-powered IoT smart-home system for everyday task assistance and connected-device control.",
+      "highlights": [
+        "Shifted the club’s AI-assistant work toward everyday task assistance after volunteering with participants with physical disabilities at the Daegu Rehabilitation Center.",
+        "Selected for the Daegu Office of Education’s SW Convergence Program (Top 20 in Daegu), obtaining KRW 2.0M in funding."
+      ],
+      "role": "Founding President, AI BerryPi",
+      "team": "",
+      "year": "2019 – 2020",
+      "tags": ["Raspberry Pi", "IoT"],
+      "url": "",
+      "links": { "github": "", "report": "", "demo": "" },
+      "photos": [],
+      "group": "high-school",
+      "featured": false
+    }
+  ]
+}
